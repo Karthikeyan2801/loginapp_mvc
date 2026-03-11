@@ -1,0 +1,14 @@
+<h2>Accounts</h2>
+
+<table border="1">
+<tr>
+<th>Account Number</th>
+<th>Balance</th>
+</tr>
+
+<tr th:each="a : ${accounts}">
+<td th:text="${a.accountNumber}"></td>
+<td th:text="${a.balance}"></td>
+</tr>
+
+</table>
